@@ -15,8 +15,6 @@
 
 * [交互终端](https://github.com/INotGreen/XiebroC2/wiki/常用命令)
 * [文件管理](https://github.com/INotGreen/XiebroC2/wiki/文件管理)
-* [内存执行](https://github.com/INotGreen/XiebroC2/wiki/内存执行)
 * [反向代理](https://github.com/INotGreen/XiebroC2/wiki/反向代理)
-
 * [加载lua插件](https://github.com/INotGreen/XiebroC2/wiki/加载插件)
 
