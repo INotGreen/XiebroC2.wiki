@@ -1,5 +1,3 @@
-* 
-
 # 文档目录
 
 * [首页](https://github.com/INotGreen/XiebroC2/wiki)
@@ -13,14 +11,12 @@
 
 ## 模块介绍
 
-* [常用文件](https://github.com/INotGreen/XiebroC2/wiki/常用文件)
-* [会话管理](https://github.com/INotGreen/XiebroC2/wiki/会话管理)
-  * [交互终端](https://github.com/INotGreen/XiebroC2/wiki/交互终端)
-  * [文件管理](https://github.com/INotGreen/XiebroC2/wiki/文件管理)
-  * [内存执行](https://github.com/INotGreen/XiebroC2/wiki/内存执行)
-  * [进阶功能](https://github.com/INotGreen/XiebroC2/wiki/进阶功能)
-* [加载插件](https://github.com/INotGreen/XiebroC2/wiki/加载插件)
+- [Profile参数介绍](https://github.com/INotGreen/XiebroC2/wiki/Profile介绍)
 
-## 本地功能
-
+* [交互终端](https://github.com/INotGreen/XiebroC2/wiki/常用命令)
+* [文件管理](https://github.com/INotGreen/XiebroC2/wiki/文件管理)
+* [内存执行](https://github.com/INotGreen/XiebroC2/wiki/内存执行)
 * [反向代理](https://github.com/INotGreen/XiebroC2/wiki/反向代理)
+
+* [加载lua插件](https://github.com/INotGreen/XiebroC2/wiki/加载插件)
+
