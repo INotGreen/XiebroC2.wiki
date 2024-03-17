@@ -1,3 +1,3 @@
 git add .
-git commit -m "cmake"
+git commit -m "cmakwe"
 git push origin master
