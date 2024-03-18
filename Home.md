@@ -1,13 +1,16 @@
-# 文档目录
+## 版本更新
 
-* [首页](https://github.com/INotGreen/XiebroC2/wiki)
+[+] 2024.2.18 XiebroC2-3.1发布
+
+[+] 2024.2.20 XiebroC2-3.1 修复文件管理进程管理
+
+[+] 2024.2.29 XiebroC2更新，添加Websocket通信协议，支持域前置和cdn上线、修复3.1中的数个bug:[xiebroc2-v3.1.1](https://github.com/INotGreen/XiebroC2/releases/download/XiebroC2-v3.1.1/XiebroC2-v3.1.1.7z)
+
+[+] 2024 3.17 添加反向代理服务
 
 ## 开始使用
 
 * [快速使用](https://github.com/INotGreen/XiebroC2/wiki/快速使用)
-* [注意事项](https://github.com/INotGreen/XiebroC2/wiki/注意事项)
-
-* [版本更新](https://github.com/INotGreen/XiebroC2/wiki/版本更新)
 
 ## 模块介绍
 
