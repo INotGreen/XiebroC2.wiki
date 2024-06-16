@@ -53,7 +53,7 @@ Control side (currently only supports windows)
 
 Attack->listener->Add, select payload, currently only TCP and websocket protocols are supported, and they are all long connections, the advantage is fast echo speed
 
-## Windows online demo
+## Windows
 
 [demo](https://private-user-images.githubusercontent.com/89376703/305162512-771c2e88-afd8-493d-a575-7e10149837dd.mp4)
 
