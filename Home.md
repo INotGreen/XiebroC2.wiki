@@ -1,24 +1,25 @@
-## 版本更新
+## Version update
 
-- 2024.2.18 XiebroC2-3.1发布
+- 2024.2.18 XiebroC2-3.1 released
 
--  2024.2.20 XiebroC2-3.1 修复文件管理进程管理
+- 2024.2.20 XiebroC2-3.1 fixes file management process management
 
+- 2024.2.29 XiebroC2 update, add Websocket communication protocol, support domain fronting and CDN online, fix several bugs in 3.1
 
-- 2024.2.29 XiebroC2更新，添加Websocket通信协议，支持域前置和cdn上线、修复3.1中的数个bug
+- 2024 3.17 add reverse proxy service
 
-- 2024 3.17 添加反向代理服务
+- 2024.6.16 add Mac client and screenshot, fix Socks5 bug
 
-## 开始使用
+## Get started
 
-* [快速使用](https://github.com/INotGreen/XiebroC2/wiki/快速使用)
+* [QuickStart](https://github.com/INotGreen/XiebroC2/wiki/QuickStart)
 
-## 模块介绍
+## Module introduction
 
-- [Profile参数介绍](https://github.com/INotGreen/XiebroC2/wiki/Profile介绍)
+- [ProfileIntroduction](https://github.com/INotGreen/XiebroC2/wiki/ProfileIntroduction)
 
-* [交互终端](https://github.com/INotGreen/XiebroC2/wiki/常用命令)
-* [文件管理](https://github.com/INotGreen/XiebroC2/wiki/文件管理)
-* [反向代理](https://github.com/INotGreen/XiebroC2/wiki/反向代理)
-* [加载lua插件](https://github.com/INotGreen/XiebroC2/wiki/加载插件)
-
+* [Interactive terminal](https://github.com/INotGreen/XiebroC2/wiki/Commands)
+* [File management](https://github.com/INotGreen/XiebroC2/wiki/FileManagement)
+* [ReverseProxy](https://github.com/INotGreen/XiebroC2/wiki/ReverseProxy)
+* [Load lua plugin](https://github.com/INotGreen/XiebroC2/wiki/LoadPlugin)
+* [](https://github.com/INotGreen/XiebroC2/wiki/)
