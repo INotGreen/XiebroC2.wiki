@@ -83,3 +83,7 @@ $ WINEDEBUG=-all wine XiebroC2MAc
 demo
 
 [demo](https://private-user-images.githubusercontent.com/89376703/340112431-83fda5b2-eb02-4327-88ff-78d92d5e872b.mp4)
+
+
+
+If you encounter the problem of Chinese garbled characters, the solution to the problem is here [Wine solves Chinese garbled characters](https://eliu.github.io/2021/03/19/Play-Windows-Classic-Games-on-macOS/)
