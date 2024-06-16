@@ -16,3 +16,8 @@ socks5 192.168.31.81 6722
 ### proxifier
 
 [Show proxy success (here 192.168.31.81 is the address of vps)](https://github.com/INotGreen/XiebroC2/blob/main/Image/image-20240317225244712.png)
+
+
+
+ [ReverseProxy](https://private-user-images.githubusercontent.com/89376703/340113321-efe48833-3045-480b-8112-0da1997a978c.mp4)
+
