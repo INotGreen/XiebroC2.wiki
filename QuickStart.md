@@ -44,7 +44,7 @@ Modify TeamServerIP in the profile.json file to your vps address
 ## Start:
 
 ```bash
-Teamserver_win.exe -c profile.json
+Teamserver.exe -c profile.json
 ```
 
 Control side (currently only supports windows)
