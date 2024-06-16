@@ -22,4 +22,4 @@
 * [File management](https://github.com/INotGreen/XiebroC2/wiki/FileManagement)
 * [ReverseProxy](https://github.com/INotGreen/XiebroC2/wiki/ReverseProxy)
 * [Load lua plugin](https://github.com/INotGreen/XiebroC2/wiki/LoadPlugin)
-* [](https://github.com/INotGreen/XiebroC2/wiki/)
+* [SourceCompile](https://github.com/INotGreen/XiebroC2/wiki/SourceCompile)
