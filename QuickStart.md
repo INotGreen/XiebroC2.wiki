@@ -71,8 +71,7 @@ Next, we use Homebrew to install Wine:
 
 ```
 $ sudo spctl --master-disable # Allow installation of software from unknown sources
-$ brew tap gcenx/wine
-$ brew cask install --no-quarantine wine-crossover
+$ brew install --cask wine-stable
 ```
 
 ```
