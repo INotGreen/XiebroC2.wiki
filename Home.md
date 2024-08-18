@@ -14,7 +14,7 @@
 
   ## 开始使用
 
-  * [快速入门](https://github.com/INotGreen/XiebroC2/wiki/QuickStart)
+  * [快速入门](https://github.com/INotGreen/XiebroC2/wiki/快速开始)
 
   ## 模块介绍
 
