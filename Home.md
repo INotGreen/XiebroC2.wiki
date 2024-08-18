@@ -20,8 +20,8 @@
 
   - [Profile介绍](https://github.com/INotGreen/XiebroC2/wiki/Profile介绍)
 
-  * [交互终端](https://github.com/INotGreen/XiebroC2/wiki/命令中心)
+  * [命令中心](https://github.com/INotGreen/XiebroC2/wiki/命令中心)
   * [文件管理](https://github.com/INotGreen/XiebroC2/wiki/文件管理)
   * [反向代理](https://github.com/INotGreen/XiebroC2/wiki/反向代理)
-  * [加载lua插件](https://github.com/INotGreen/XiebroC2/wiki/插件加载)
+  * [加载插件](https://github.com/INotGreen/XiebroC2/wiki/插件加载)
   * [源码编译](https://github.com/INotGreen/XiebroC2/wiki/源码编译)
