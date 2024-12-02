@@ -1,7 +1,7 @@
 ```json
 {
-    "TeamServerIP": "192.168.31.81",
-    "TeamServerPort": "8880",
+    "Host": "192.168.31.81",
+    "wsPort": "8880",
     "Password": "123456",
     "StagerPort": "4050",
     "Telegram_Token": "",
@@ -19,7 +19,7 @@
 
 
 
-### 1.TeamServerPort
+### 1.wsPort
 
 Teamserver的连接端口
 
